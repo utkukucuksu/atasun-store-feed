@@ -1,7 +1,26 @@
 {
-  "generated_at": "2026-12-04T07:29:32+03:00",
-  "count": 348,
-  "added": [],
+  "generated_at": "2026-12-05T15:09:59+03:00",
+  "count": 349,
+  "added": [
+    "M34105 Koru Florya Avm"
+  ],
   "removed": [],
-  "changed": []
+  "changed": [
+    {
+      "code": "M34023",
+      "name": "İstiklal Cadde",
+      "fields": [
+        "status",
+        "hours"
+      ]
+    },
+    {
+      "code": "M34019",
+      "name": "Forum İstanbul Avm",
+      "fields": [
+        "status",
+        "hours"
+      ]
+    }
+  ]
 }
