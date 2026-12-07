@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<stores schema_version="1.1" source="https://www.atasunoptik.com.tr/kurumsal/nerelerdeyiz_1476" generated_at="2026-12-06T15:06:33+03:00" count="349">
+<stores schema_version="1.1" source="https://www.atasunoptik.com.tr/kurumsal/nerelerdeyiz_1476" generated_at="2026-12-07T16:43:06+03:00" count="349">
   <store code="M34071">
     <name>Silivri Cadde</name>
     <slug>silivri-cadde</slug>
@@ -5830,7 +5830,7 @@
     <type>Cadde</type>
     <status>open</status>
     <hours>Açık (08:30-18:30 saatleri arasında) Pazar: KAPALI</hours>
-    <phone />
+    <phone>+903122225425</phone>
     <mobile>+905453727134</mobile>
     <address>Gazimahallesi Mah. Silahtar Cad.</address>
     <opening_hours inferred="false">
@@ -6307,7 +6307,7 @@
     <type>Cadde</type>
     <status>open</status>
     <hours>Açık (09:00-19:00 saatleri arasında) Pazar: KAPALI</hours>
-    <phone />
+    <phone>+903444130880</phone>
     <mobile>+905448896318</mobile>
     <address>Güneşli Mahallesi Cumhuriyet Caddesi No:7 Elbistan, Kahramanmaraş</address>
     <opening_hours inferred="false">
