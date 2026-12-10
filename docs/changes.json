@@ -1,7 +1,29 @@
 {
-  "generated_at": "2026-12-09T19:56:29+03:00",
+  "generated_at": "2026-12-10T21:28:05+03:00",
   "count": 349,
   "added": [],
   "removed": [],
-  "changed": []
+  "changed": [
+    {
+      "code": "M33001",
+      "name": "Mersin Forum Avm",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "code": "M33005",
+      "name": "Mersin Novacity Avm",
+      "fields": [
+        "name"
+      ]
+    },
+    {
+      "code": "M31003",
+      "name": "İskenderun Park Forbest Avm",
+      "fields": [
+        "name"
+      ]
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<stores schema_version="1.1" source="https://www.atasunoptik.com.tr/kurumsal/nerelerdeyiz_1476" generated_at="2026-12-09T19:56:29+03:00" count="349">
+<stores schema_version="1.1" source="https://www.atasunoptik.com.tr/kurumsal/nerelerdeyiz_1476" generated_at="2026-12-10T21:28:05+03:00" count="349">
   <store code="M34071">
     <name>Silivri Cadde</name>
     <slug>silivri-cadde</slug>
@@ -2152,7 +2152,7 @@
     </location>
   </store>
   <store code="M33001">
-    <name>Mersın Forum Avm</name>
+    <name>Mersin Forum Avm</name>
     <slug>mersin-forum-avm</slug>
     <url>https://www.atasunoptik.com.tr/kurumsal/mersin-forum-avm</url>
     <type>AVM</type>
@@ -2172,7 +2172,7 @@
     </opening_hours>
     <location>
       <city id="33">Mersin</city>
-      <district id="223">Yenişehir</district>
+      <district id="1043">Akdeniz</district>
       <country>TR</country>
       <latitude>36.784051</latitude>
       <longitude>34.58934</longitude>
@@ -3907,7 +3907,7 @@
     </location>
   </store>
   <store code="M31003">
-    <name>İskenderun Park Forbes Avm</name>
+    <name>İskenderun Park Forbest Avm</name>
     <slug>iskenderun-park-forbes-avm</slug>
     <url>https://www.atasunoptik.com.tr/kurumsal/iskenderun-park-forbes-avm</url>
     <type>AVM</type>
@@ -6544,7 +6544,7 @@
     </location>
   </store>
   <store code="M33005">
-    <name>Mersin Novacıty Avm</name>
+    <name>Mersin Novacity Avm</name>
     <slug>mersin-novacity</slug>
     <url>https://www.atasunoptik.com.tr/kurumsal/mersin-novacity</url>
     <type>AVM</type>
