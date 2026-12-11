@@ -1,28 +1,18 @@
 {
-  "generated_at": "2026-12-10T21:28:05+03:00",
-  "count": 349,
-  "added": [],
+  "generated_at": "2026-12-11T22:45:31+03:00",
+  "count": 351,
+  "added": [
+    "M31001 İskenderun Prıme Mall Avm",
+    "M06014 Kızılay Avm"
+  ],
   "removed": [],
   "changed": [
     {
-      "code": "M33001",
-      "name": "Mersin Forum Avm",
+      "code": "M31002",
+      "name": "Antakya Prıme Mall Avm",
       "fields": [
-        "name"
-      ]
-    },
-    {
-      "code": "M33005",
-      "name": "Mersin Novacity Avm",
-      "fields": [
-        "name"
-      ]
-    },
-    {
-      "code": "M31003",
-      "name": "İskenderun Park Forbest Avm",
-      "fields": [
-        "name"
+        "status",
+        "hours"
       ]
     }
   ]
