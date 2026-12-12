@@ -1,19 +1,7 @@
 {
-  "generated_at": "2026-12-11T22:45:31+03:00",
+  "generated_at": "2026-12-12T21:27:27+03:00",
   "count": 351,
-  "added": [
-    "M31001 İskenderun Prıme Mall Avm",
-    "M06014 Kızılay Avm"
-  ],
+  "added": [],
   "removed": [],
-  "changed": [
-    {
-      "code": "M31002",
-      "name": "Antakya Prıme Mall Avm",
-      "fields": [
-        "status",
-        "hours"
-      ]
-    }
-  ]
+  "changed": []
 }
