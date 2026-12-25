@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<stores schema_version="1.1" source="https://www.atasunoptik.com.tr/kurumsal/nerelerdeyiz_1476" generated_at="2026-12-24T13:35:14+03:00" count="351">
+<stores schema_version="1.1" source="https://www.atasunoptik.com.tr/kurumsal/nerelerdeyiz_1476" generated_at="2026-12-25T13:44:00+03:00" count="352">
   <store code="M34071">
     <name>Silivri Cadde</name>
     <slug>silivri-cadde</slug>
@@ -5866,7 +5866,7 @@
     <type>Cadde</type>
     <status>open</status>
     <hours>Açık (08:30-18:30 saatleri arasında) Pazar: KAPALI</hours>
-    <phone>+903122225425</phone>
+    <phone />
     <mobile>+905453727134</mobile>
     <address>Gazimahallesi Mah. Silahtar Cad.</address>
     <opening_hours inferred="false">
@@ -9439,6 +9439,33 @@
       <country>TR</country>
       <latitude />
       <longitude>31.127822</longitude>
+    </location>
+  </store>
+  <store code="F34002">
+    <name>Taşdelen Cadde</name>
+    <slug>tasdelen-cadde</slug>
+    <url>https://www.atasunoptik.com.tr/kurumsal/tasdelen-cadde</url>
+    <type>Cadde</type>
+    <status>open</status>
+    <hours>Açık (09:00-20:00 saatleri arasında) Pazar: 12:00:20:00</hours>
+    <phone />
+    <mobile />
+    <address>Turgut Özal Caddesi No:112-118 A Çekmeköy/İstanbul</address>
+    <opening_hours inferred="false">
+      <day name="monday" open="09:00" close="20:00" />
+      <day name="tuesday" open="09:00" close="20:00" />
+      <day name="wednesday" open="09:00" close="20:00" />
+      <day name="thursday" open="09:00" close="20:00" />
+      <day name="friday" open="09:00" close="20:00" />
+      <day name="saturday" open="09:00" close="20:00" />
+      <day name="sunday" open="12:00" close="20:00" />
+    </opening_hours>
+    <location>
+      <city id="34">İstanbul</city>
+      <district id="1030">Çekmeköy</district>
+      <country>TR</country>
+      <latitude />
+      <longitude />
     </location>
   </store>
 </stores>
