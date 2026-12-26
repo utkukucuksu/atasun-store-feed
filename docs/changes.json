@@ -1,17 +1,7 @@
 {
-  "generated_at": "2026-12-25T13:44:00+03:00",
+  "generated_at": "2026-12-26T13:13:31+03:00",
   "count": 352,
-  "added": [
-    "F34002 Taşdelen Cadde"
-  ],
+  "added": [],
   "removed": [],
-  "changed": [
-    {
-      "code": "F06002",
-      "name": "Ankara Sılahtar Cadde",
-      "fields": [
-        "phone"
-      ]
-    }
-  ]
+  "changed": []
 }
