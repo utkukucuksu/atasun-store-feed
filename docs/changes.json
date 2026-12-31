@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-30T13:53:44+03:00",
+  "generated_at": "2026-12-31T14:11:33+03:00",
   "count": 352,
   "added": [],
   "removed": [],
-  "changed": []
+  "changed": [
+    {
+      "code": "M34023",
+      "name": "İstiklal Cadde",
+      "fields": [
+        "status",
+        "hours"
+      ]
+    }
+  ]
 }
